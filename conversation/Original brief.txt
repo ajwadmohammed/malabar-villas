@@ -1,0 +1,263 @@
+what are the best and top trending github repo for UIUX
+Best & Trending GitHub Repositories for UI/UX — December 2026
+The biggest trend in UI/UX development right now is AI-powered design engineering, combining design intelligence, reusable components, premium animations, and AI coding agents.
+
+I've categorized the repositories based on GitHub popularity, recent growth, design quality potential, and practical usefulness.
+
+1. Top trending AI UI/UX repositories
+These repositories help AI coding agents generate professional interfaces rather than generic AI-looking websites.
+
+Rank	GitHub repository	Stars (approx.)	Best for
+1	UI/UX Pro Max	161.7K	Complete UI/UX design intelligence
+2	Awesome Design MD	138.1K	Professional brand design systems
+3	Taste Skill	127.6K	Premium, non-generic interfaces
+4	Impeccable	124.6K	UI auditing and design refinement
+5	Hallmark	69K	Human-designed aesthetics
+6	Emil Kowalski Skills	63.8K	Micro-interactions and motion design
+7	UI Skills	11.5K	Design engineering guidelines
+8	Apple Design Skill	7.6K	Apple-inspired UI/UX
+9	Scroll Craft	6.2K	Immersive scrolling experiences
+10	Oil UI	4.5K	Design exploration and refinement
+These are among the popular and fast-growing repositories tracked in December 2026. 
+
+2. Best UI component libraries
+For building actual production-ready websites, dashboards, SaaS applications and web platforms.
+
+Repository	Best for	My rating
+shadcn/ui	Modern, customizable design systems	10/10
+React Bits	Creative interactive websites	9.8/10
+Magic UI	Premium animated components	9.7/10
+Aceternity UI	High-end landing page effects	9.6/10
+Cult UI	Creative modern components	9.4/10
+Motion Primitives	Elegant micro-interactions	9.4/10
+Origin UI	Clean application interfaces	9.3/10
+Material UI	Enterprise applications	9/10
+Ant Design	Complex enterprise dashboards	9/10
+DaisyUI	Rapid Tailwind development	8.8/10
+3. Best animation and immersive UI repositories
+Repository	Specialty
+Three.js	Interactive 3D websites
+GSAP	Cinematic web animations
+Motion	Smooth React animations
+Lenis	Premium smooth scrolling
+Anime.js	Advanced animation sequences
+Liquid Glass	Apple-style glass interfaces
+Canvas UI	Creative WebGL effects
+Auto Animate	Automatic layout animations
+4. Best open-source UI/UX design tools
+Repository	Purpose
+Penpot	Open-source Figma alternative
+Onlook	Visual AI-powered design and development
+Excalidraw	Wireframing and brainstorming
+Storybook	Component testing and documentation
+Lucide	Consistent modern icons
+Design Resources for Developers	Fonts, colors, icons and design resources
+Awesome Design Tools	Curated UI/UX design resources
+5. Fastest-growing repositories to watch
+Based on recent weekly and monthly GitHub star growth:
+
+Repository	Recent growth
+Taste Skill	+15,534/month
+Awesome Design MD	+12,500/month
+Vercel Labs UI	+8,900/month
+Hallmark	+4,600/week
+Apple Design Skill	+4,500/month
+Liquid Glass	+4,200/month
+Impeccable	+3,700/week
+UI/UX Pro Max	+3,400/week
+React Bits	+2,400/month
+Figures are based on third-party GitHub trend trackers from December 2026. 
+
+6. My recommended ultimate UI/UX stack
+If your goal is to build premium, modern, visually distinctive, production-ready websites using AI, I would combine the following:
+
+Layer	Recommended repository
+Design intelligence	UI/UX Pro Max
+Design system references	Awesome Design MD
+Visual aesthetics	Taste Skill
+Anti-generic AI design	Hallmark
+UI/UX quality auditing	Impeccable
+Core UI components	shadcn/ui
+Creative components	React Bits
+Premium effects	Magic UI + Aceternity UI
+Micro-interactions	Emil Kowalski Skills
+Animation engine	GSAP + Motion
+Smooth scrolling	Lenis
+3D experiences	Three.js
+Icons	Lucide
+Visual editing	Onlook
+Component documentation	Storybook
+7. Top five repositories I would start with
+UI/UX Pro Max — design intelligence and UX decisions.
+Awesome Design MD — consistent, professional design language.
+Taste Skill — premium typography, spacing and layouts.
+shadcn/ui — production-ready component foundation.
+React Bits — distinctive visual experiences and animations.
+Together, these cover the journey from design decisions to frontend implementation. Add Impeccable for quality auditing and accessibility refinement.
+
+Live GitHub discovery links:
+
+GitHub Trending
+UI Design Repositories
+UX Design Repositories
+Design Systems
+Design Engineering
+Note: Star counts are approximate, and my ratings are subjective recommendations rather than benchmark results. I prioritized modern web development and AI-assisted UI/UX engineering; I have not individually tested every repository or verified its latest release and license.
+
+Use all of those best ticket repositories for the development of this website. I will give you the link of the current website. We have been assigned to redesign the website to get more sales. Currently the main problem with the website is loading time, and another thing it is now right now connected to their YouTube video, which is taking too much time to load. That is why we will be connecting. I will directly give you the video asset, we'll compress it, and let's not make it pixelated. We'll compress it and show in accurate format for user-friendly access and fast loading across all devices, including mobile and laptop and computers. For now, what I need you to do is use all the best ticket-type repositories and create the first PRD, okay? And design requirement document, DRD and design requirement document. Our website should have scroll effects, animations, good components. You can use all the best tools as well, like Magic UI, React Bits, 21st.dev, and various other tools for best components. We will use the Facebook's Aesthetics style of web design for user-friendly design. For some section, we will do one thing: in one section we will use this style, in another one we will use the liquid glass format. Otherwise, you tell me the world's best resort website. We can have a look and recreate that similar design for our client. I will give you the link of our website of the client. Along with that, deal with the logo part as well.
+We’ll approach this as a conversion-focused premium resort website redesign, not simply a visual upgrade. The objective is to increase direct bookings, enquiries and revenue while delivering a fast, luxurious and memorable digital experience.
+
+Before development, we will establish two master documents:
+
+PRD — Product Requirements Document: Business objectives, features, booking journeys, technical requirements, performance and conversion targets.
+DRD — Design Requirements Document: Visual identity, typography, layouts, components, animations, responsive design and interaction guidelines.
+1. Proposed design direction
+I recommend combining luxury hospitality aesthetics with Facebook/Meta-inspired usability and selective Apple Liquid Glass elements.
+
+Design style	Where we will use it
+Luxury editorial design	Homepage, accommodation and resort experiences
+Facebook/Meta-inspired usability	Navigation, information cards, galleries and user interactions
+Apple Liquid Glass	Floating navigation, booking widgets and selected overlays
+Cinematic design	Hero video and immersive resort storytelling
+Minimalist design	Booking forms, pricing and contact sections
+Bento grid layouts	Amenities, facilities and resort highlights
+Scroll-based storytelling	Experiences, destinations and accommodation showcases
+We should avoid making every section heavily animated or glass-based. A luxury resort website should feel like one cohesive brand rather than a collection of unrelated UI effects.
+
+2. World-class resort websites for inspiration
+These are established luxury hospitality brands I recommend evaluating as design references.
+
+Resort website	What we should study
+Aman	Ultra-luxury minimalism and photography
+Soneva	Immersive storytelling and natural luxury
+Six Senses	Wellness and experience-focused design
+One&Only	Premium presentation and booking journeys
+Four Seasons	Navigation and conversion architecture
+Rosewood	Editorial typography and brand storytelling
+COMO Hotels	Sophisticated minimalism
+The Brando	Destination-focused storytelling
+Alila Hotels	Contemporary hospitality aesthetics
+Banyan Tree	Emotional storytelling and experiences
+My preferred starting combination would be Aman's visual sophistication, Soneva's storytelling, Four Seasons' booking usability and Apple's interaction design.
+
+3. UI/UX engineering toolkit
+We will use the repositories selectively, assigning each a specific responsibility rather than installing everything and compromising performance.
+
+Tool or repository	Responsibility
+UI/UX Pro Max	Design intelligence and UX planning
+Awesome Design MD	Design system references
+Taste Skill	Visual sophistication
+Impeccable	Design quality auditing
+Hallmark	Avoiding generic AI-generated aesthetics
+Emil Kowalski Skills	Micro-interactions
+UI Skills	Design engineering standards
+shadcn/ui	Accessible core components
+React Bits	Creative visual components
+Magic UI	Premium animated elements
+21st.dev	Component discovery and inspiration
+Aceternity UI	Selected immersive effects
+Motion Primitives	Refined transitions
+GSAP	Advanced scroll storytelling
+Motion	Component animations
+Lenis	Smooth scrolling where appropriate
+Three.js	Optional lightweight 3D experiences
+Lucide	Consistent iconography
+Storybook	Component documentation
+Lighthouse	Performance auditing
+Playwright	Cross-browser and functional testing
+axe-core	Accessibility testing
+4. Video optimization strategy
+Replacing the existing YouTube embed with an optimized, directly hosted video is a sensible approach. However, the video must not become another loading bottleneck.
+
+Proposed video delivery architecture
+Requirement	Implementation
+Primary video format	WebM where supported
+Compatibility format	MP4 H.264
+Desktop resolution	Up to 1080p, depending on source quality
+Mobile resolution	Optimized 480p–720p
+Compression	FFmpeg with quality-based encoding
+Initial loading	Lightweight poster image
+Playback	Muted, inline and autoplay where permitted
+Slow connections	Static image fallback
+Hosting	CDN-backed asset delivery
+Accessibility	Reduced-motion and data-saving support
+Audio	Removed from decorative background videos
+The user should see the website immediately, even before the video finishes downloading. We will determine the optimal compression settings after inspecting the original video to preserve visual quality.
+
+5. Proposed performance targets
+These will be formalized in the PRD.
+
+Metric	Target
+Lighthouse mobile performance	90+
+Lighthouse desktop performance	95+
+Largest Contentful Paint (LCP)	≤ 2.5 seconds
+Interaction to Next Paint (INP)	≤ 200 ms
+Cumulative Layout Shift (CLS)	≤ 0.1
+Accessibility score	95+
+SEO score	95+
+Responsive compatibility	Mobile, tablet and desktop
+Booking accessibility	Prominent throughout the website
+These are engineering targets, not guaranteed results before auditing the existing infrastructure.
+
+6. Sales and conversion strategy
+The website will be designed around turning visitors into paying customers.
+
+Potential features include prominent Book Now buttons, mobile sticky booking controls, WhatsApp enquiries, simplified booking forms, accommodation comparisons, authentic guest reviews, direct booking benefits, curated packages, trust indicators, immersive galleries and clear pricing information.
+
+We will also plan analytics to measure booking conversions, enquiry submissions, booking abandonment, CTA clicks and visitor engagement.
+
+7. Logo and brand identity
+The logo will be treated as part of the overall brand system.
+
+We will evaluate the existing logo for brand recognition, scalability, typography, readability and luxury positioning. Depending on the findings, we can retain, refine or redesign it.
+
+The DRD will specify:
+
+Brand asset	Requirement
+Primary logo	Full brand identity
+Secondary logo	Compact alternative
+Monogram	Small-format brand symbol
+Favicon	Browser and mobile identity
+Light variant	Dark backgrounds
+Dark variant	Light backgrounds
+SVG format	Sharp, lightweight rendering
+Brand palette	Consistent visual identity
+Typography	Premium and readable
+Logo guidelines	Spacing, sizing and usage
+8. Documentation deliverables
+Once you provide the client's website, I will structure the project documentation as follows:
+
+Document	Contents
+Existing Website Audit	Performance, UX, SEO and conversion problems
+Competitor Analysis	Luxury resort website benchmarking
+PRD v1.0	Complete product and business requirements
+DRD v1.0	Complete visual and interaction requirements
+Design System	Colors, typography, spacing and components
+Technical Architecture	Frameworks, libraries and infrastructure
+Asset Optimization Plan	Video, images, fonts and logos
+Conversion Strategy	Booking and sales optimization
+Development Roadmap	Phased implementation
+QA & Acceptance Criteria	Performance, accessibility and functional testing
+9. Proposed technology stack
+Layer	Technology
+Framework	Next.js
+Language	TypeScript
+Styling	Tailwind CSS
+Components	shadcn/ui + selected premium components
+Animation	GSAP + Motion
+Image optimization	AVIF / WebP
+Video optimization	FFmpeg
+Icons	Lucide
+Rendering	Static generation or server-side rendering as appropriate
+Analytics	GA4 or equivalent
+SEO	Structured data, metadata and sitemap
+Testing	Playwright + Lighthouse
+Send me the client's current website link
+That is all I need to begin the initial audit. You can provide the original video and logo assets later.
+
+Once I have the link, we can establish the actual website structure, identify its weaknesses, benchmark suitable competitors and prepare the client-specific PRD and DRD v1.0.
+
+The recommendations above are preliminary. I have not yet audited the client's website, verified the current versions and licenses of every repository, or benchmarked the reference websites. The final design direction and technology choices will be based on those findings.
+
+Our guiding principle: Luxury aesthetics. Exceptional performance. Effortless usability. Higher conversions.
+
