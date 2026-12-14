@@ -1,4 +1,4 @@
-# The Malabar Villas
+# oic
 
 Static resort website for OEC Green Developers in Thalayad, Kozhikode. Open [the homepage](website/index.html) locally, or publish the website folder directly to a static host.
 
