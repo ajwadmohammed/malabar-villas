@@ -416,14 +416,21 @@ bookingForm.addEventListener("submit", (event) => {
 });
 
 /* ---------- Lazy images: fade in when loaded ---------- */
+body.classList.add("lazy-fx");
 document.querySelectorAll('img[loading="lazy"]').forEach((image) => {
   const done = () => image.classList.add("is-loaded");
-  if (image.complete && image.naturalWidth) done();
+  if (image.complete) done();
   else {
     image.addEventListener("load", done, {once: true});
     image.addEventListener("error", done, {once: true});
   }
 });
+// Safety net: never leave a picture hidden if a load event is missed.
+setInterval(() => {
+  document.querySelectorAll('img[loading="lazy"]:not(.is-loaded)').forEach((image) => {
+    if (image.complete) image.classList.add("is-loaded");
+  });
+}, 1500);
 
 /* ---------- Hero title: letters typed in as particles, then scattered on scroll ---------- */
 (() => {
