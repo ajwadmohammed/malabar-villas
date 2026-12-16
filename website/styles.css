@@ -359,8 +359,9 @@ body:not(.has-js) [data-reveal]{opacity:1;transform:none}
 }
 
 /* lazy images: fade and sharpen in once loaded */
-.lazy-fx img[loading="lazy"]{opacity:0;filter:blur(14px);transition:opacity .9s var(--ease),filter 1.1s var(--ease),transform 1.6s var(--ease)}
-.lazy-fx img[loading="lazy"].is-loaded{opacity:1;filter:none}
+img[style*="background-image"]{background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+.lazy-fx img[loading="lazy"]{filter:blur(10px);transition:filter 1s var(--ease),transform 1.6s var(--ease)}
+.lazy-fx img[loading="lazy"].is-loaded{filter:none}
 .menu-photo,.location-figure,.prologue-figure,.feature figure,.villa figure,.developer figure,.shot img{background:#3a352e}
 .tone-light .feature figure,.tone-light .prologue-figure{background:var(--paper-2)}
 .fx-title .hero-inner>h1{transform:none!important}

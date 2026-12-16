@@ -425,7 +425,15 @@ document.querySelectorAll('img[loading="lazy"]').forEach((image) => {
     image.addEventListener("error", done, {once: true});
   }
 });
-// Safety net: never leave a picture hidden if a load event is missed.
+// Sideways galleries: fetch all their pictures once the section is near.
+document.querySelectorAll(".villa-track, .gallery-track, .landscape-media").forEach((track) => {
+  new IntersectionObserver(([entry], observer) => {
+    if (!entry.isIntersecting) return;
+    track.querySelectorAll("img").forEach((image) => { image.loading = "eager"; });
+    observer.disconnect();
+  }, {rootMargin: "800px 0px"}).observe(track);
+});
+// Safety net: never leave a picture blurred if a load event is missed.
 setInterval(() => {
   document.querySelectorAll('img[loading="lazy"]:not(.is-loaded)').forEach((image) => {
     if (image.complete) image.classList.add("is-loaded");
