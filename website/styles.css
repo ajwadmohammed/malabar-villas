@@ -134,6 +134,9 @@ body:not(.has-js) .hero-inner>*{opacity:1;transform:none}
 
 /* prologue */
 .prologue{padding:clamp(100px,14vw,200px) 0}
+.prologue-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:center}
+.prologue-figure{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.prologue-figure img{position:absolute;top:-9%;width:100%;height:118%;object-fit:cover}
 .prologue h2{margin:28px 0 48px;font-size:clamp(32px,4.2vw,68px);line-height:1.06;text-transform:none;max-width:22ch}
 .split-words .w{opacity:.16;transition:opacity .4s linear}
 .split-words .w.is-on{opacity:1}
@@ -296,9 +299,9 @@ body:not(.has-js) [data-reveal]{opacity:1;transform:none}
 
 /* tablet */
 @media (max-width:1000px){
-  .location-grid,.different-grid,.developer-grid,.faq-grid,.booking-grid{grid-template-columns:1fr}
+  .prologue-grid,.location-grid,.different-grid,.developer-grid,.faq-grid,.booking-grid{grid-template-columns:1fr}
   .different-head{position:static}
-  .location-figure{aspect-ratio:4/3}
+  .location-figure,.prologue-figure{aspect-ratio:4/3}
   .figure-grid{grid-template-columns:1fr 1fr}
   .figure:nth-child(3){padding-left:0;border-left:0}
   .figure:nth-child(n+3){border-top:1px solid var(--line-light);margin-top:28px}
