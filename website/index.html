@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#24211d">
 <title>The Malabar Villas | Private Villa Retreat in Kozhikode</title>
 <link rel="icon" href="assets/oec-leaf-icon.png" sizes="64x64" type="image/png">
+<link rel="preload" as="image" href="assets/hq/hero-1920.webp" imagesrcset="assets/hq/hero-1280.webp 1280w, assets/hq/hero-1920.webp 1920w, assets/hq/hero-2560.webp 2560w" imagesizes="100vw" media="(min-width: 761px)">
 <link rel="preload" href="assets/cormorant.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script defer src="app.js"></script>
@@ -39,7 +40,7 @@
 </header>
 
 <div class="menu" id="menu" hidden>
-  <div class="menu-photo"><img src="assets/canopy-cover.webp" alt="" width="1440" height="810" loading="lazy"></div>
+  <div class="menu-photo"><img src="assets/hq/canopy-1280.webp" srcset="assets/hq/canopy-1280.webp 1280w, assets/hq/canopy-1920.webp 1920w" sizes="(max-width: 1000px) 92vw, 50vw" alt="" width="1920" height="1080" loading="lazy" decoding="async"></div>
   <nav class="menu-nav" aria-label="Main navigation">
     <a href="#prologue"><span>01</span>The retreat</a>
     <a href="#location"><span>02</span>Location</a>
@@ -63,17 +64,18 @@
 <!-- HERO -->
 <section class="hero tone-dark" aria-labelledby="hero-title">
   <div class="hero-media">
-    <picture><source media="(max-width: 760px)" srcset="assets/malabar-hero-mobile.webp"><img src="assets/malabar-hero.webp" srcset="assets/malabar-hero.webp 1440w, assets/malabar-hero-wide.webp 1920w" sizes="100vw" alt="" width="1920" height="1080" fetchpriority="high"></picture>
+    <picture><source media="(max-width: 760px)" srcset="assets/hq/hero-mobile-720.webp 720w, assets/hq/hero-mobile-1080.webp 1080w" sizes="100vw"><img src="assets/hq/hero-1920.webp" srcset="assets/hq/hero-1280.webp 1280w, assets/hq/hero-1920.webp 1920w, assets/hq/hero-2560.webp 2560w" sizes="100vw" alt="" width="2560" height="1440" fetchpriority="high" decoding="async"></picture>
     <video class="hero-video" playsinline autoplay muted loop preload="none" aria-hidden="true" data-video="assets/malabar-hero.mp4" data-wide-video="assets/malabar-hero-2160.mp4" data-mobile-video="assets/malabar-hero-mobile.mp4" data-fallback-video="assets/malabar-hero.webm"></video>
   </div>
   <div class="hero-shade"></div>
+  <canvas class="title-particles" aria-hidden="true"></canvas>
   <div class="hero-inner">
     <p class="label hero-eyebrow">Private villa retreat</p>
     <div class="hero-figures">
       <p><strong>03</strong><span>private villas</span></p>
       <p><strong>12</strong><span>guests in the<br>largest villa</span></p>
     </div>
-    <h1 id="hero-title">The Malabar Villas<span>beside the Malabar Wildlife Sanctuary</span></h1>
+    <h1 id="hero-title"><span class="visually-hidden">The Malabar Villas</span><span class="title-lines" aria-hidden="true"><span class="tl">The</span><span class="tl">Malabar</span><span class="tl">Villas</span></span><span class="title-sub">beside the Malabar Wildlife Sanctuary</span></h1>
     <dl class="hero-meta">
       <div><dt>Location</dt><dd>Thalayad, Kozhikode, Kerala</dd></div>
       <div><dt>Landscape</dt><dd>Western Ghats</dd></div>
@@ -96,7 +98,7 @@
       <a class="text-link" href="#booking">Check availability</a>
     </div>
     </div>
-    <figure class="prologue-figure" data-parallax><img src="assets/hibiscus.webp" alt="Hibiscus Villa lit up among the trees at dusk" width="720" height="514" loading="lazy"></figure>
+    <figure class="prologue-figure" data-parallax><img src="assets/hq/aerial-800.webp" srcset="assets/hq/aerial-800.webp 800w, assets/hq/aerial-1163.webp 1163w" sizes="(max-width: 1000px) 92vw, 50vw" alt="Hibiscus Villa lit up among the trees at dusk" width="1163" height="1600" loading="lazy" decoding="async"></figure>
   </div>
 </section>
 
@@ -116,7 +118,7 @@
       <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=The+Malabar+Villas+Thalayad+Kozhikode">Get directions <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
     </div>
     <figure class="location-figure" data-parallax>
-      <img src="assets/malabar-hero-wide.webp" alt="Mist over the forested valley around The Malabar Villas" width="1920" height="1080" loading="lazy">
+      <img src="assets/hq/valley-800.webp" srcset="assets/hq/valley-800.webp 800w, assets/hq/valley-1300.webp 1300w" sizes="(max-width: 1000px) 92vw, 50vw" alt="Mist over the forested valley around The Malabar Villas" width="1300" height="1625" loading="lazy" decoding="async">
       <figcaption>26th Mile, Periamala Churathode Road · Thalayad 673 574</figcaption>
     </figure>
   </div>
@@ -132,22 +134,22 @@
     <div class="features">
       <article class="feature" data-reveal>
         <span class="feature-no">01</span>
-        <figure><img src="assets/collection-pool.webp" alt="A private pool beside the forest at Hibiscus Villa" width="1440" height="810" loading="lazy"></figure>
+        <figure><img src="assets/hq/pool-1280.webp" srcset="assets/hq/pool-1280.webp 1280w, assets/hq/pool-1920.webp 1920w, assets/hq/pool-2560.webp 2560w" sizes="(max-width: 1000px) 92vw, 50vw" alt="A private pool beside the forest at Hibiscus Villa" width="2560" height="1440" loading="lazy" decoding="async"></figure>
         <div><h3>Private pools</h3><ul><li>Hibiscus has a private pool and jacuzzi</li><li>Iris has an infinity pool above the reservoir</li><li>Heliconia has decks facing the sanctuary</li></ul></div>
       </article>
       <article class="feature" data-reveal>
         <span class="feature-no">02</span>
-        <figure><img src="assets/hibiscus-room.webp" alt="A timber bedroom in Hibiscus Villa" width="1000" height="562" loading="lazy"></figure>
+        <figure><img src="assets/hq/room-1280.webp" srcset="assets/hq/room-1280.webp 1280w, assets/hq/room-1920.webp 1920w" sizes="(max-width: 1000px) 92vw, 50vw" alt="A timber bedroom in Hibiscus Villa" width="1920" height="1080" loading="lazy" decoding="async"></figure>
         <div><h3>Butler &amp; concierge</h3><ul><li>A property team on hand during your stay</li><li>Help arranging a visit to the treehouse</li><li>Trail advice before you set out</li></ul></div>
       </article>
       <article class="feature" data-reveal>
         <span class="feature-no">03</span>
-        <figure><img src="assets/falls-wide.webp" alt="Churathode Waterfalls over mossy rock" width="1920" height="1080" loading="lazy"></figure>
+        <figure><img src="assets/hq/falls-1280.webp" srcset="assets/hq/falls-1280.webp 1280w, assets/hq/falls-1920.webp 1920w, assets/hq/falls-2560.webp 2560w" sizes="(max-width: 1000px) 92vw, 50vw" alt="Churathode Waterfalls over mossy rock" width="2560" height="1440" loading="lazy" decoding="async"></figure>
         <div><h3>Forest trails</h3><ul><li>A walk to Churathode Waterfalls</li><li>A forest spring along the way</li><li>A wooden treehouse lookout</li></ul></div>
       </article>
       <article class="feature" data-reveal>
         <span class="feature-no">04</span>
-        <figure><img src="assets/hibiscus-veranda.webp" alt="The timber veranda of Hibiscus Villa" width="1440" height="810" loading="lazy"></figure>
+        <figure><img src="assets/hq/veranda-1280.webp" srcset="assets/hq/veranda-1280.webp 1280w, assets/hq/veranda-1920.webp 1920w" sizes="(max-width: 1000px) 92vw, 50vw" alt="The timber veranda of Hibiscus Villa" width="1920" height="1080" loading="lazy" decoding="async"></figure>
         <div><h3>Timber and stone</h3><ul><li>Hibiscus is built with seasoned timber</li><li>Iris uses wood and natural stone</li><li>Solar energy and rainwater harvesting</li></ul></div>
       </article>
     </div>
@@ -168,7 +170,7 @@
   </div>
   <div class="villa-track" tabindex="0" aria-label="The villas, scroll sideways">
     <article class="villa" id="hibiscus-villa">
-      <figure><img src="assets/hibiscus-veranda.webp" alt="Hibiscus Villa’s sunlit timber veranda" width="1440" height="810" loading="lazy"></figure>
+      <figure><img src="assets/hq/veranda-1280.webp" srcset="assets/hq/veranda-1280.webp 1280w, assets/hq/veranda-1920.webp 1920w" sizes="(max-width: 1000px) 92vw, 50vw" alt="Hibiscus Villa’s sunlit timber veranda" width="1920" height="1080" loading="lazy" decoding="async"></figure>
       <div class="villa-body">
         <h3>Hibiscus</h3>
         <dl class="villa-specs"><div><dt>Bedrooms</dt><dd>4</dd></div><div><dt>Guests</dt><dd>Up to 12</dd></div></dl>
@@ -177,7 +179,7 @@
       </div>
     </article>
     <article class="villa" id="heliconia-villa">
-      <figure><img src="assets/heliconia.webp" alt="The timber gable at Heliconia Villa, framed by palms" width="720" height="514" loading="lazy"></figure>
+      <figure><img src="assets/hq/heliconia-770.webp" srcset="assets/hq/heliconia-770.webp 770w" sizes="(max-width: 1000px) 92vw, 50vw" alt="The timber gable at Heliconia Villa, framed by palms" width="770" height="550" loading="lazy" decoding="async"></figure>
       <div class="villa-body">
         <h3>Heliconia</h3>
         <dl class="villa-specs"><div><dt>Bedrooms</dt><dd>3</dd></div><div><dt>Guests</dt><dd>Up to 9</dd></div></dl>
@@ -186,7 +188,7 @@
       </div>
     </article>
     <article class="villa" id="iris-villa">
-      <figure><img src="assets/iris.webp" alt="The approach to Iris Villa through the trees" width="720" height="514" loading="lazy"></figure>
+      <figure><img src="assets/hq/iris-960.webp" srcset="assets/hq/iris-960.webp 960w, assets/hq/iris-1600.webp 1600w" sizes="(max-width: 1000px) 92vw, 50vw" alt="The approach to Iris Villa through the trees" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="villa-body">
         <h3>Iris</h3>
         <dl class="villa-specs"><div><dt>Bedrooms</dt><dd>4</dd></div><div><dt>Guests</dt><dd>Up to 12</dd></div></dl>
@@ -214,9 +216,9 @@
 <!-- LANDSCAPE TABS -->
 <section class="landscape tone-dark" id="landscape" aria-labelledby="landscape-title">
   <div class="landscape-media">
-    <img class="is-active" data-scene="canopy" src="assets/forest.webp" alt="Mist lifting from the forested hills of the Western Ghats" width="1080" height="608" loading="lazy">
-    <img data-scene="hibiscus" src="assets/hibiscus-room.webp" alt="A timber bedroom in Hibiscus Villa with windows facing the trees" width="1000" height="562" loading="lazy">
-    <img data-scene="falls" src="assets/falls-wide.webp" alt="Churathode Waterfalls cascading over mossy rocks" width="1920" height="1080" loading="lazy">
+    <img class="is-active" data-scene="canopy" src="assets/hq/forest-1280.webp" srcset="assets/hq/forest-1280.webp 1280w, assets/hq/forest-1920.webp 1920w" sizes="100vw" alt="Mist lifting from the forested hills of the Western Ghats" width="1920" height="1080" loading="lazy" decoding="async">
+    <img data-scene="hibiscus" src="assets/hq/room-1280.webp" srcset="assets/hq/room-1280.webp 1280w, assets/hq/room-1920.webp 1920w" sizes="100vw" alt="A timber bedroom in Hibiscus Villa with windows facing the trees" width="1920" height="1080" loading="lazy" decoding="async">
+    <img data-scene="falls" src="assets/hq/falls-1280.webp" srcset="assets/hq/falls-1280.webp 1280w, assets/hq/falls-1920.webp 1920w, assets/hq/falls-2560.webp 2560w" sizes="100vw" alt="Churathode Waterfalls cascading over mossy rocks" width="2560" height="1440" loading="lazy" decoding="async">
   </div>
   <div class="landscape-shade"></div>
   <div class="wrap landscape-inner">
@@ -240,20 +242,20 @@
     <p class="drag-hint" aria-hidden="true"><span></span>Drag to scroll</p>
   </div>
   <div class="gallery-track" tabindex="0" aria-label="Gallery, scroll sideways">
-    <button type="button" class="shot shot-film" data-film="0" aria-label="Play the film Hibiscus by amã"><img src="assets/film-0.webp" alt="" width="640" height="360" loading="lazy"><span class="shot-caption">Film · Hibiscus by amã</span></button>
-    <figure class="shot shot-tall"><img src="assets/treehouse.webp" alt="The wooden treehouse above the vegetation" width="582" height="800" loading="lazy"><figcaption>The treehouse</figcaption></figure>
-    <figure class="shot"><img src="assets/iris.webp" alt="The approach to Iris Villa through the trees" width="720" height="514" loading="lazy"><figcaption>The approach to Iris</figcaption></figure>
-    <button type="button" class="shot shot-film" data-film="1" aria-label="Play the film The Western Ghats from above"><img src="assets/film-1.webp" alt="" width="520" height="292" loading="lazy"><span class="shot-caption">Film · The Western Ghats from above</span></button>
-    <figure class="shot shot-tall"><img src="assets/waterfall.webp" alt="Churathode Waterfalls" width="580" height="800" loading="lazy"><figcaption>Churathode Waterfalls</figcaption></figure>
-    <figure class="shot"><img src="assets/canopy-cover.webp" alt="A villa roof among the palms, seen from above" width="1440" height="810" loading="lazy"><figcaption>Above the canopy</figcaption></figure>
-    <button type="button" class="shot shot-film" data-film="2" aria-label="Play the film Inside Hibiscus Villa"><img src="assets/film-2.webp" alt="" width="520" height="292" loading="lazy"><span class="shot-caption">Film · Inside Hibiscus Villa</span></button>
+    <button type="button" class="shot shot-film" data-film="0" aria-label="Play the film Hibiscus by amã"><img src="assets/hq/film-0-960.webp" srcset="assets/hq/film-0-960.webp 960w, assets/hq/film-0-1600.webp 1600w" sizes="(max-width: 1000px) 92vw, 50vw" alt="" width="1600" height="900" loading="lazy" decoding="async"><span class="shot-caption">Film · Hibiscus by amã</span></button>
+    <figure class="shot shot-tall"><img src="assets/hq/treehouse-800.webp" srcset="assets/hq/treehouse-800.webp 800w, assets/hq/treehouse-1163.webp 1163w" sizes="(max-width: 1000px) 92vw, 50vw" alt="The wooden treehouse above the vegetation" width="1163" height="1600" loading="lazy" decoding="async"><figcaption>The treehouse</figcaption></figure>
+    <figure class="shot"><img src="assets/hq/iris-960.webp" srcset="assets/hq/iris-960.webp 960w, assets/hq/iris-1600.webp 1600w" sizes="(max-width: 1000px) 92vw, 50vw" alt="The approach to Iris Villa through the trees" width="1600" height="900" loading="lazy" decoding="async"><figcaption>The approach to Iris</figcaption></figure>
+    <button type="button" class="shot shot-film" data-film="1" aria-label="Play the film The Western Ghats from above"><img src="assets/hq/film-1-960.webp" srcset="assets/hq/film-1-960.webp 960w, assets/hq/film-1-1600.webp 1600w" sizes="(max-width: 1000px) 92vw, 50vw" alt="" width="1600" height="900" loading="lazy" decoding="async"><span class="shot-caption">Film · The Western Ghats from above</span></button>
+    <figure class="shot shot-tall"><img src="assets/hq/waterfall-800.webp" srcset="assets/hq/waterfall-800.webp 800w, assets/hq/waterfall-1200.webp 1200w" sizes="(max-width: 1000px) 92vw, 50vw" alt="Churathode Waterfalls" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Churathode Waterfalls</figcaption></figure>
+    <figure class="shot"><img src="assets/hq/canopy-1280.webp" srcset="assets/hq/canopy-1280.webp 1280w, assets/hq/canopy-1920.webp 1920w" sizes="(max-width: 1000px) 92vw, 50vw" alt="A villa roof among the palms, seen from above" width="1920" height="1080" loading="lazy" decoding="async"><figcaption>Above the canopy</figcaption></figure>
+    <button type="button" class="shot shot-film" data-film="2" aria-label="Play the film Inside Hibiscus Villa"><img src="assets/hq/film-2-960.webp" srcset="assets/hq/film-2-960.webp 960w, assets/hq/film-2-1600.webp 1600w" sizes="(max-width: 1000px) 92vw, 50vw" alt="" width="1600" height="900" loading="lazy" decoding="async"><span class="shot-caption">Film · Inside Hibiscus Villa</span></button>
   </div>
 </section>
 
 <!-- DEVELOPER -->
 <section class="developer tone-dark" id="developer" aria-labelledby="developer-title">
   <div class="wrap developer-grid">
-    <figure data-parallax><img src="assets/story.webp" alt="The timber facade of Hibiscus Villa" width="840" height="840" loading="lazy"></figure>
+    <figure data-parallax><img src="assets/hq/story-800.webp" srcset="assets/hq/story-800.webp 800w, assets/hq/story-1080.webp 1080w" sizes="(max-width: 1000px) 92vw, 50vw" alt="The timber facade of Hibiscus Villa" width="1080" height="1080" loading="lazy" decoding="async"></figure>
     <div>
       <p class="label">[ 07 ] The developer</p>
       <h2 id="developer-title">OEC Green Developers</h2>

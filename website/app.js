@@ -29,6 +29,7 @@ body.classList.add("has-js");
     if (shown >= 100) {
       body.classList.add("is-loaded");
       body.classList.remove("is-loading");
+      document.dispatchEvent(new Event("site:loaded"));
       return;
     }
     requestAnimationFrame(tick);
@@ -318,7 +319,7 @@ document.querySelectorAll("[data-film]").forEach((button) => button.addEventList
   const chapter = filmChapters[index];
   document.querySelector("#film-dialog-title").textContent = chapter.title;
   filmFeedback.textContent = "";
-  filmPlayer.poster = "assets/film-" + index + ".webp";
+  filmPlayer.poster = "assets/hq/film-" + index + "-960.webp";
   const connection = navigator.connection;
   const limitedData = connection?.saveData || ["slow-2g", "2g", "3g"].includes(connection?.effectiveType);
   const filmAsset = compact.matches || limitedData ? "hibiscus-mobile.mp4" : "hibiscus-film.mp4";
@@ -413,3 +414,171 @@ bookingForm.addEventListener("submit", (event) => {
   }
   window.location.assign(target);
 });
+
+/* ---------- Lazy images: fade in when loaded ---------- */
+document.querySelectorAll('img[loading="lazy"]').forEach((image) => {
+  const done = () => image.classList.add("is-loaded");
+  if (image.complete && image.naturalWidth) done();
+  else {
+    image.addEventListener("load", done, {once: true});
+    image.addEventListener("error", done, {once: true});
+  }
+});
+
+/* ---------- Hero title: letters typed in as particles, then scattered on scroll ---------- */
+(() => {
+  const canvas = document.querySelector(".title-particles");
+  const title = document.querySelector("#hero-title");
+  const lines = [...title.querySelectorAll(".tl")];
+  const ctx = canvas && canvas.getContext("2d");
+  if (!ctx || motion.matches) return;
+  body.classList.add("fx-title");
+
+  let particles = [];
+  let chars = [];            // {x, y, h} right edge of each char, for the cursor
+  let dpr = 1;
+  let startTime = 0;
+  let introDone = false;
+  let solidAt = 0;
+  let running = false;
+  let scatter = 0;
+  const STEP_MS = 75;        // typing speed per letter
+  const FLY_MS = 750;        // time for a letter's particles to settle
+
+  function build() {
+    const heroBox = hero.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(heroBox.width * dpr);
+    canvas.height = Math.round(heroBox.height * dpr);
+    const style = getComputedStyle(title);
+    const size = parseFloat(style.fontSize);
+    const font = style.fontWeight + " " + size + "px " + style.fontFamily;
+    const gap = Math.max(2.5, size / 46);
+    particles = [];
+    chars = [];
+    let charIndex = 0;
+
+    for (const line of lines) {
+      const box = line.getBoundingClientRect();
+      const text = line.textContent.toUpperCase();
+      const off = document.createElement("canvas");
+      const w = Math.ceil(box.width + size * 0.4);
+      const h = Math.ceil(box.height);
+      off.width = w;
+      off.height = h;
+      const o = off.getContext("2d", {willReadFrequently: true});
+      o.font = font;
+      if ("letterSpacing" in o) o.letterSpacing = style.letterSpacing;
+      const m = o.measureText(text);
+      const ascent = m.fontBoundingBoxAscent ?? size * 0.92;
+      const descent = m.fontBoundingBoxDescent ?? size * 0.29;
+      const baseline = (h - (ascent + descent)) / 2 + ascent;
+      o.fillStyle = "#fff";
+      o.fillText(text, 0, baseline);
+      const edges = [];
+      for (let i = 1; i <= text.length; i++) edges.push(o.measureText(text.slice(0, i)).width);
+      const data = o.getImageData(0, 0, w, h).data;
+      const left = box.left - heroBox.left;
+      const top = box.top - heroBox.top;
+      for (let y = 0; y < h; y += gap) {
+        for (let x = 0; x < w; x += gap) {
+          const jx = x + Math.random() * gap * 0.6;
+          const jy = y + Math.random() * gap * 0.6;
+          if (data[(Math.floor(jy) * w + Math.floor(jx)) * 4 + 3] < 120) continue;
+          let c = edges.findIndex((edge) => jx < edge);
+          if (c < 0) c = text.length - 1;
+          const angle = Math.random() * Math.PI * 2;
+          const radius = size * (0.4 + Math.random() * 1.4);
+          particles.push({
+            tx: left + jx, ty: top + jy,
+            sx: Math.cos(angle) * radius, sy: Math.sin(angle) * radius * 0.6,
+            dx: (Math.random() - 0.3) * size * 5, dy: (Math.random() - 0.5) * size * 1.4 - size * 0.6,
+            c: charIndex + c,
+            a: 0.55 + Math.random() * 0.45,
+            s: gap * (0.45 + Math.random() * 0.4),
+            p: Math.random() * Math.PI * 2
+          });
+        }
+      }
+      edges.forEach((edge) => chars.push({x: left + edge + size * 0.06, y: top + baseline - ascent * 0.72, h: ascent * 0.82}));
+      charIndex += text.length;
+    }
+  }
+
+  const ease = (t) => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
+
+  function frame(now) {
+    const t = now - startTime;
+    const typed = Math.floor(t / STEP_MS);
+    const totalChars = chars.length;
+    if (!introDone && t > totalChars * STEP_MS + FLY_MS + 350) {
+      introDone = true;
+      solidAt = now;
+      body.classList.add("title-solid");
+    }
+    // Particles fade out once the solid title is in, and come back as you scroll away.
+    const settleFade = introDone ? Math.max(0, 1 - (now - solidAt) / 900) : 1;
+    const visible = Math.max(settleFade, Math.min(1, scatter * 3));
+    title.querySelector(".title-lines").style.opacity = introDone ? String(Math.max(0, 1 - scatter * 3)) : "";
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    if (visible > 0.01) {
+      ctx.fillStyle = "#f6f2ea";
+      const sc = ease(scatter);
+      for (const q of particles) {
+        const local = (t - q.c * STEP_MS) / FLY_MS;
+        if (local <= 0) continue;
+        const e = ease(local);
+        const shimmer = introDone ? 0 : Math.sin(now / 140 + q.p) * 0.6;
+        const x = q.tx + q.sx * (1 - e) + q.dx * sc + shimmer;
+        const y = q.ty + q.sy * (1 - e) + q.dy * sc;
+        ctx.globalAlpha = q.a * Math.min(1, local * 1.6) * visible * (1 - sc * 0.6);
+        ctx.fillRect(x, y, q.s, q.s);
+      }
+      // Typing cursor
+      const cursorOn = !introDone && Math.floor(now / 380) % 2 === 0;
+      if (cursorOn && typed >= 0) {
+        const at = chars[Math.min(typed, totalChars - 1)];
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = "#c4b08c";
+        ctx.fillRect(at.x, at.y, Math.max(2, at.h * 0.035), at.h);
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    const keepGoing = !introDone || settleFade > 0 || scatter > 0.001 || pending;
+    pending = false;
+    if (keepGoing) requestAnimationFrame(frame);
+    else running = false;
+  }
+
+  let pending = false;
+  function wake() {
+    pending = true;
+    if (!running && startTime) { running = true; requestAnimationFrame(frame); }
+  }
+
+  function start() {
+    if (startTime) return;
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => {
+      build();
+      startTime = performance.now() + 250;
+      running = true;
+      requestAnimationFrame(frame);
+    });
+  }
+
+  window.addEventListener("scroll", () => {
+    const next = Math.min(1, Math.max(0, window.scrollY / (hero.offsetHeight * 0.6)));
+    if (next !== scatter) { scatter = next; wake(); }
+  }, {passive: true});
+  let resizeTimer;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => { if (startTime) { build(); wake(); } }, 200);
+  });
+
+  if (body.classList.contains("is-loaded")) start();
+  else document.addEventListener("site:loaded", start, {once: true});
+})();
