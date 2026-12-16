@@ -484,6 +484,7 @@ document.querySelectorAll('img[loading="lazy"]').forEach((image) => {
         for (let x = 0; x < w; x += gap) {
           const jx = x + Math.random() * gap * 0.6;
           const jy = y + Math.random() * gap * 0.6;
+          if (jx >= w || jy >= h) continue;
           if (data[(Math.floor(jy) * w + Math.floor(jx)) * 4 + 3] < 120) continue;
           let c = edges.findIndex((edge) => jx < edge);
           if (c < 0) c = text.length - 1;
@@ -509,7 +510,7 @@ document.querySelectorAll('img[loading="lazy"]').forEach((image) => {
 
   function frame(now) {
     const t = now - startTime;
-    const typed = Math.floor(t / STEP_MS);
+    const typed = Math.floor((t - FLY_MS * 0.55) / STEP_MS);
     const totalChars = chars.length;
     if (!introDone && t > totalChars * STEP_MS + FLY_MS + 350) {
       introDone = true;
